@@ -12,6 +12,7 @@ import RecentProjects from "@/components/RecentProjects";
 import { FloatingNav } from "@/components/ui/FloatingNavbar";
 import Projects from "@/components/projects/Projects";
 import Contact from "@/components/contact/Contact";
+import Hackathons from "@/components/Hackethons";
 
 // export const metadata: Metadata = {
 //   title: "Home",
@@ -30,6 +31,7 @@ const Home = () => {
         {/* <RecentProjects /> */}
         <Clients />
         <Experience />
+        <Hackathons />
         {/* <Approach /> */}
         <Contact />
         <Footer />

@@ -7,15 +7,14 @@ import { ThemeProvider } from "./provider";
 const inter = Inter({ subsets: ["latin"] });
 
 // export const metadata: Metadata = {
-//   title: "Aryan's Portfolio",
+//   title: "Arjun Gehlot Portfolio",
 //   description: "Modern & Minimal Portfolio",
 // };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://aryang.xyz"),
   title: {
-    default: "Aryan Gupta - Software Developer",
-    template: "%s | Aryan Gupta",
+    default: "Arjun Gehlot - Software Developer",
+    template: "%s | Arjun Gehlot",
   },
   description:
     "Software Developer from Bhopal specializing in React, Node.js, and full-stack web development. View my projects and get in touch for collaboration.",
@@ -27,28 +26,27 @@ export const metadata: Metadata = {
     "Bhopal",
     "India",
   ],
-  authors: [{ name: "Aryan Gupta" }],
-  creator: "Aryan Gupta",
+  authors: [{ name: "Arjun Gehlot" }],
+  creator: "Arjun Gehlot",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://aryang.xyz",
-    title: "Aryan Gupta - Software Developer",
+    title: "Arjun Gehlot - Software Developer",
     description:
       "Software Developer from Bhopal specializing in React, Node.js, and full-stack web development.",
-    siteName: "Aryan Gupta Portfolio",
+    siteName: "Arjun Gehlot Portfolio",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Aryan Gupta - Software Developer",
+        alt: "Arjun Gehlot - Software Developer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aryan Gupta - Software Developer",
+    title: "Arjun Gehlot - Software Developer",
     description:
       "Software Developer from Bhopal specializing in React, Node.js, and full-stack web development.",
     images: ["/og-image.jpg"],
